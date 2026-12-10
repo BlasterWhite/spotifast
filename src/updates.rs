@@ -30,7 +30,7 @@ pub const CONFIG: UpdateConfig = UpdateConfig {
     // next one.
     appimage: true,
     ..UpdateConfig::new(
-        "simnJS/spotifast",
+        "BlasterWhite/spotifast",
         "Spotifast",
         "spotifast",
         env!("CARGO_PKG_VERSION"),
@@ -153,7 +153,7 @@ mod tests {
     /// upstream release would replace the fork and is signed with another key.
     #[test]
     fn updates_come_from_the_fork() {
-        assert_eq!(CONFIG.repository, "simnJS/spotifast");
+        assert_eq!(CONFIG.repository, "BlasterWhite/spotifast");
         assert_eq!(
             CONFIG.publisher_key.map(str::trim),
             Some("84cacd5c5717f21f558991146b962600e8d6d8586e9334ddcd3340dbe04d30e7"),
