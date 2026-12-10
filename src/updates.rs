@@ -156,7 +156,7 @@ mod tests {
         assert_eq!(CONFIG.repository, "BlasterWhite/spotifast");
         assert_eq!(
             CONFIG.publisher_key.map(str::trim),
-            Some("84cacd5c5717f21f558991146b962600e8d6d8586e9334ddcd3340dbe04d30e7"),
+            Some("5ef8ab547fecd71d5c9474693702a6962775e3db33f87e27fdbd8e3c3d224f9f"),
             "the fork's release key, whose private half signs checksums.txt"
         );
         assert!(CONFIG.additional_publisher_keys.is_empty());
